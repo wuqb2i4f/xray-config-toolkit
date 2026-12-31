@@ -68,6 +68,7 @@
 - One Click
   - [xray-reality](https://github.com/sajjaddg/xray-reality), [Xray_bash_onekey](https://github.com/hello-yunshu/Xray_bash_onekey)
   - [v2ray-agent](https://github.com/mack-a/v2ray-agent), [Xray_onekey](https://github.com/wulabing/Xray_onekey)
+  - [xraykeeper](https://github.com/agentram/xraykeeper), [3x-ui-auto-nginx](https://github.com/xPROMSx/3x-ui-auto-nginx)
 - Magisk
   - [Magic_V2Ray](https://github.com/vincentng295/Magic_V2Ray)
 - Homebrew
@@ -111,6 +112,7 @@
   - [Streisand](https://apps.apple.com/app/streisand/id6450534064)
   - [OneXray](https://github.com/OneXray/OneXray)
   - [INCY](https://apps.apple.com/en/app/incy/id6756943388)
+  - [Nimb](https://apps.apple.com/app/nimb/id6835415042)
 - macOS arm64 & x64
   - [Happ](https://apps.apple.com/app/happ-proxy-utility/id6504287215)
   - [V2rayU](https://github.com/yanue/V2rayU)
